@@ -10,7 +10,7 @@ import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
 
 const LINE =
-  `I opened 47 tabs to fix one typo because the typo was in a comment, and before touching it I had to confirm the comment wasn't load-bearing, and tab 46, a forum post from 2019, said it was.`;
+  `I needed 47 tabs to fix one typo because the typo was in a comment, and before touching it I had to confirm the comment wasn't load-bearing, and tab 46, a forum post from 2019, said it was.`;
 
 const outDir = process.env.MAKEFUN_OUTPUT_DIR ?? "/output";
 mkdirSync(outDir, { recursive: true });
